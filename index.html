@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NovaWeb – modernes Webdesign, SEO und Website-Betreuung für Unternehmen in Bern und Umgebung.">
+<meta name="theme-color" content="#080a15">
+<title>NovaWeb | We build your digital future</title>
+<style>
+:root{--bg:#080a15;--surface:#101528;--surface2:#151b32;--white:#f6f7ff;--muted:#aab1ca;--line:rgba(255,255,255,.1);--blue:#779aff;--purple:#aa7aff;--grad:linear-gradient(110deg,#83a8ff,#9a79ff 55%,#d18bff);--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 8%,rgba(117,92,255,.12),transparent 32%),radial-gradient(ellipse at 4% 55%,rgba(68,116,255,.08),transparent 32%)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(8,10,21,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:1.45rem;font-weight:900;letter-spacing:-.07em}.logo span{color:#a68aff}.links{display:flex;gap:27px;color:var(--muted);font-size:.92rem}.links a:hover{color:white}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border:1px solid transparent;border-radius:12px;background:var(--grad);color:#080a15;font-weight:800;transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(135,112,255,.25)}.btn.ghost{background:transparent;border-color:var(--line);color:white;box-shadow:none}
+.hero{min-height:660px;display:flex;align-items:center;padding:100px 0 90px;position:relative}.hero:after{content:"";position:absolute;right:-130px;top:35px;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(134,103,255,.23),rgba(73,103,255,.08) 38%,transparent 68%);filter:blur(8px);animation:float 8s ease-in-out infinite;pointer-events:none}.hero-content{position:relative;z-index:1}.eyebrow{color:#c0aaff;text-transform:uppercase;letter-spacing:.18em;font-weight:800;font-size:.76rem}.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:100px;color:#c8cce0;font-size:.82rem;background:rgba(255,255,255,.035)}.dot{width:7px;height:7px;border-radius:50%;background:#9a83ff;box-shadow:0 0 12px #9a83ff}h1{font-size:clamp(3.2rem,8vw,6.5rem);line-height:.99;letter-spacing:-.075em;max-width:900px;margin:24px 0}.gradient{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:660px;color:var(--muted);font-size:1.15rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.proof{display:flex;gap:25px;flex-wrap:wrap;color:#b9c0d8;font-size:.87rem;margin-top:45px}.proof span:before{content:"✦";color:#a78aff;margin-right:9px}
+section{padding:88px 0}.sectionhead{max-width:700px;margin-bottom:36px}h2{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.06em;line-height:1.08;margin:12px 0 15px}.sub{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:27px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(21,27,50,.95),rgba(13,17,32,.96));transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-6px);border-color:rgba(164,135,255,.45)}.icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:rgba(144,117,255,.15);font-size:1.25rem;margin-bottom:19px}h3{margin:0 0 8px;font-size:1.12rem}.card p{color:var(--muted);margin:0;font-size:.95rem}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;align-items:stretch}.pricecard{position:relative;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(155deg,#141a31,#0e1222);display:flex;flex-direction:column}.pricecard.featured{border-color:rgba(166,130,255,.7);box-shadow:0 0 40px rgba(121,96,255,.12)}.popular{position:absolute;right:17px;top:17px;background:rgba(157,124,255,.16);color:#d3c1ff;border:1px solid rgba(157,124,255,.35);border-radius:30px;padding:5px 10px;font-size:.72rem;font-weight:800}.price{font-size:2.4rem;font-weight:850;letter-spacing:-.06em;margin:10px 0 0}.price small{font-size:.86rem;color:var(--muted);font-weight:500;letter-spacing:0}.pricecard>p{color:var(--muted);font-size:.92rem;min-height:52px}.features{list-style:none;padding:0;margin:17px 0 25px;color:#d6d9e8;font-size:.91rem}.features li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.055)}.features li:before{content:"✓";color:#a88aff;margin-right:10px;font-weight:900}.pricecard .btn{margin-top:auto}.fine{font-size:.82rem;color:#929bb8;margin-top:17px}
+.portfolio{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.project{min-height:300px;padding:28px;border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative;background:radial-gradient(circle at 78% 18%,rgba(157,105,255,.43),transparent 38%),linear-gradient(135deg,#1b2850,#101323 70%);transition:transform .3s}.project:hover{transform:translateY(-5px)}.project.alt{background:radial-gradient(circle at 78% 18%,rgba(93,145,255,.38),transparent 40%),linear-gradient(135deg,#183b48,#101323 70%)}.project:before{content:"";position:absolute;right:28px;top:28px;width:42%;height:58%;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.015));transform:rotate(5deg)}.project>*{position:relative}.tag{font-size:.73rem;color:#d2c3ff;letter-spacing:.14em;text-transform:uppercase;font-weight:800}.project p{color:#c1c9df;max-width:390px;margin:4px 0 0}.note{font-size:.82rem;color:#929bb8;margin-top:14px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}.aboutbox{min-height:300px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(circle at 50% 40%,rgba(142,106,255,.26),transparent 52%),linear-gradient(145deg,#141a31,#0d1120);display:grid;place-items:center;text-align:center;padding:25px}.monogram{font-size:5rem;font-weight:950;letter-spacing:-.1em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.aboutcopy p{color:var(--muted)}
+.steps{max-width:760px}.step{display:flex;gap:18px;padding:19px 0;border-bottom:1px solid var(--line)}.stepnum{color:#b59aff;font-weight:900;font-size:1.05rem}.step p{margin:0;color:var(--muted)}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq .card{padding:22px}.faq p{color:var(--muted);margin:0;font-size:.92rem}
+.cta{border:1px solid rgba(151,126,255,.3);background:radial-gradient(circle at 90% 10%,rgba(130,101,255,.22),transparent 38%),#111528;border-radius:24px;padding:45px}.contactline{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.contactline a{color:#c7b5ff;text-decoration:underline;text-underline-offset:4px}
+footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-22px,20px)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:800px){.links{display:none}.hero{min-height:590px;padding:75px 0}.grid,.pricing{grid-template-columns:1fr}.portfolio,.about,.faq{grid-template-columns:1fr}.pricecard>p{min-height:0}.cta{padding:29px}.navin{height:68px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+<a class="logo" href="#home">NOVA<span>WEB</span></a>
+<nav class="links" aria-label="Navigation"><a href="#leistungen">Leistungen</a><a href="#preise">Preise</a><a href="#projekte">Projekte</a><a href="#ueber">Über mich</a><a href="#kontakt">Kontakt</a></nav>
+<a class="btn" href="#kontakt">Projekt anfragen ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+<div class="pill"><span class="dot"></span> Webdesign aus der Region Bern</div>
+<h1>We build your<br><span class="gradient">digital future.</span></h1>
+<p class="lead">Wir gestalten moderne Websites, die dein Unternehmen authentisch zeigen und deine Kundinnen und Kunden einfach ans Ziel bringen. Persönlich, durchdacht und passend zu deinem Budget.</p>
+<div class="actions"><a class="btn" href="#kontakt">Kostenloses Erstgespräch anfragen ↗</a><a class="btn ghost" href="#projekte">Unsere Arbeit ansehen</a></div>
+<div class="proof"><span>Individuelle Lösungen</span><span>Mobilfreundliches Design</span><span>Persönliche Betreuung</span></div>
+</div></section>
+
+<section id="leistungen"><div class="wrap">
+<div class="sectionhead reveal"><div class="eyebrow">Unsere Leistungen</div><h2>Alles für deinen <span class="gradient">Online-Auftritt.</span></h2><p class="sub">Vom ersten Entwurf bis zur laufenden Pflege: Wir suchen gemeinsam die Lösung, die wirklich zu deinem Unternehmen passt.</p></div>
+<div class="grid">
+<article class="card reveal"><div class="icon">✦</div><h3>Webdesign & Redesign</h3><p>Ein moderner, klarer Auftritt, der deine Marke widerspiegelt – neu erstellt oder durchdacht überarbeitet.</p></article>
+<article class="card reveal"><div class="icon">⌁</div><h3>Responsive Websites</h3><p>Übersichtlich und angenehm bedienbar auf Smartphone, Tablet und Computer.</p></article>
+<article class="card reveal"><div class="icon">↗</div><h3>SEO-Grundlagen</h3><p>Saubere Seitenstruktur, Seitentitel und relevante Inhalte als Basis für die Auffindbarkeit in Suchmaschinen.</p></article>
+<article class="card reveal"><div class="icon">▦</div><h3>Online-Shops</h3><p>Produktseiten und ein klarer Kaufablauf – passend zum Umfang und den Anforderungen deines Shops.</p></article>
+<article class="card reveal"><div class="icon">◷</div><h3>Terminbuchung</h3><p>Praktische Buchungslösungen, damit Kundinnen und Kunden einfacher einen passenden Termin finden.</p></article>
+<article class="card reveal"><div class="icon">♡</div><h3>Website-Betreuung</h3><p>Unterstützung bei kleinen Anpassungen, Inhaltsupdates und der laufenden Weiterentwicklung.</p></article>
+</div></div></section>
+
+<section id="preise"><div class="wrap">
+<div class="sectionhead reveal"><div class="eyebrow">Transparente Richtpreise</div><h2>Ein passendes Paket. <span class="gradient">Ein klarer Start.</span></h2><p class="sub">Die folgenden Preise sind Start-Richtpreise für überschaubare Projekte. Nach einem Gespräch erhältst du eine genaue Offerte – ohne versteckte Überraschungen.</p></div>
+<div class="pricing">
+<article class="pricecard reveal"><div class="eyebrow">Für den Einstieg</div><h3>Starter</h3><div class="price">ab CHF 590</div><p>Für kleine Unternehmen, die professionell online sichtbar werden möchten.</p><ul class="features"><li>Bis zu 3 Inhaltsseiten</li><li>Individuelles Grunddesign</li><li>Optimierung für Mobilgeräte</li><li>Kontaktmöglichkeit</li><li>SEO-Basiseinstellungen</li><li>Eine Korrekturrunde</li></ul><a class="btn ghost" href="#kontakt">Starter anfragen</a></article>
+<article class="pricecard featured reveal"><span class="popular">Beliebte Wahl</span><div class="eyebrow">Für wachsende Betriebe</div><h3>Business</h3><div class="price">ab CHF 990</div><p>Mehr Platz für Leistungen, Vertrauen und Anfragen.</p><ul class="features"><li>Bis zu 6 Inhaltsseiten</li><li>Individueller Seitenaufbau</li><li>Optimierung für Mobilgeräte</li><li>Kontaktformular</li><li>SEO-Grundlagen</li><li>Zwei Korrekturrunden</li></ul><a class="btn" href="#kontakt">Business anfragen</a></article>
+<article class="pricecard reveal"><div class="eyebrow">Für grössere Vorhaben</div><h3>Plus</h3><div class="price">ab CHF 1'590</div><p>Für umfangreichere Websites mit zusätzlichen Anforderungen.</p><ul class="features"><li>Bis zu 10 Inhaltsseiten</li><li>Erweitertes individuelles Design</li><li>Mobiloptimierung</li><li>Erweiterte Inhaltsstruktur</li><li>SEO-Basiseinstellungen</li><li>Drei Korrekturrunden</li></ul><a class="btn ghost" href="#kontakt">Plus anfragen</a></article>
+</div>
+<p class="fine">Richtpreise in CHF. Online-Shops, Buchungssysteme, Texte, Übersetzungen, Spezialfunktionen und umfangreiche SEO-Arbeiten werden separat offeriert. Domain, Hosting, Plattform-Abos und externe Dienste sind nicht enthalten und werden vorab transparent ausgewiesen. Betreuung kann nach Umfang separat vereinbart werden.</p>
+<div class="grid" style="margin-top:22px">
+<article class="card reveal"><h3>Website-Betreuung</h3><p><strong>ab CHF 39 / Monat</strong><br>Für kleine Inhaltsanpassungen und regelmässige Unterstützung. Umfang und Reaktionszeit werden schriftlich vereinbart.</p></article>
+<article class="card reveal"><h3>SEO-Unterstützung</h3><p><strong>ab CHF 149 einmalig</strong><br>Für eine erste Prüfung und grundlegende On-Page-Verbesserungen. Keine Garantie für Google-Rankings.</p></article>
+<article class="card reveal"><h3>Zusatzfunktionen</h3><p><strong>Individuelle Offerte</strong><br>Online-Shop, Terminbuchung und spezielle Integrationen werden passend zum Projekt kalkuliert.</p></article>
+</div>
+</div></section>
+
+<section id="projekte"><div class="wrap">
+<div class="sectionhead reveal"><div class="eyebrow">Portfolio</div><h2>Mit Ideen zum <span class="gradient">Ergebnis.</span></h2><p class="sub">Hier zeigen wir ausgewählte Designkonzepte. Mit jedem Projekt wächst unser Portfolio.</p></div>
+<div class="portfolio">
+<article class="project reveal"><div class="tag">Demo-Konzept · Wellness</div><h3>Grounded Wellness</h3><p>Ein ruhiges, modernes Konzept für ein fiktives Wellness-Studio – mit Fokus auf Angebote und Terminbuchung.</p></article>
+<article class="project alt reveal"><div class="tag">Dein Unternehmen</div><h3>Das nächste Projekt könnte deins sein.</h3><p>Wir entwickeln einen passenden digitalen Auftritt für deine Marke.</p></article>
+</div><p class="note">Grounded Wellness ist ein selbst erstelltes Demo-Projekt und kein echter Kundenauftrag.</p>
+</div></section>
+
+<section id="ueber"><div class="wrap about">
+<div class="aboutbox reveal"><div><div class="monogram">NW</div><div class="eyebrow">NovaWeb · Region Bern</div></div></div>
+<div class="aboutcopy reveal"><div class="eyebrow">Über NovaWeb</div><h2>Gute Zusammenarbeit beginnt mit <span class="gradient">Zuhören.</span></h2>
+<p>Ich bin der Gründer von NovaWeb und interessiere mich dafür, wie gute digitale Lösungen Menschen und Unternehmen weiterbringen können. Ich arbeite gerne mit Menschen, höre genau zu und möchte verstehen, was ein Betrieb wirklich braucht – nicht einfach irgendeine Website verkaufen.</p>
+<p>Gemeinsam suchen wir eine Lösung, die zu deinen Zielen, deinen Kundinnen und Kunden und deinem Budget passt. Mir ist wichtig, offen zu kommunizieren, sorgfältig zu arbeiten und aus Feedback das Beste herauszuholen. Jedes Projekt ist eine Chance, etwas Sinnvolles zu gestalten und dazuzulernen.</p>
+<p>NovaWeb ist im Aufbau. Deshalb zeigen wir unsere Demo-Arbeiten transparent und vereinbaren Umfang, Kosten und Zeitplan vor Projektbeginn klar.</p></div>
+</div></section>
+
+<section id="ablauf"><div class="wrap"><div class="sectionhead reveal"><div class="eyebrow">So arbeiten wir</div><h2>Von der Idee bis <span class="gradient">zum Launch.</span></h2></div>
+<div class="steps">
+<div class="step reveal"><div class="stepnum">01</div><div><h3>Erstgespräch</h3><p>Wir lernen dein Unternehmen, deine Ziele und deine Wünsche kennen.</p></div></div>
+<div class="step reveal"><div class="stepnum">02</div><div><h3>Plan & Offerte</h3><p>Du erhältst einen verständlichen Vorschlag mit Umfang, Preis und Zeitplan.</p></div></div>
+<div class="step reveal"><div class="stepnum">03</div><div><h3>Design & Umsetzung</h3><p>Wir entwickeln den Auftritt und stimmen wichtige Schritte mit dir ab.</p></div></div>
+<div class="step reveal"><div class="stepnum">04</div><div><h3>Prüfung & Übergabe</h3><p>Nach Tests und Freigabe besprechen wir Veröffentlichung und Übergabe.</p></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="sectionhead reveal"><div class="eyebrow">Häufige Fragen</div><h2>Gut zu <span class="gradient">wissen.</span></h2></div>
+<div class="faq">
+<article class="card reveal"><h3>Ist das Erstgespräch kostenlos?</h3><p>Ja. Wir besprechen unverbindlich deine Wünsche und prüfen, welcher Umfang sinnvoll sein könnte.</p></article>
+<article class="card reveal"><h3>Gehört die Website danach mir?</h3><p>Die Übergabe, Zugänge und Nutzungsrechte werden vor Projektstart transparent in der Offerte festgehalten.</p></article>
+<article class="card reveal"><h3>Sind Domain und Hosting im Preis?</h3><p>Nein. Externe Kosten wie Domain, Hosting oder Plattform-Abos werden separat ausgewiesen und möglichst direkt vom Kunden getragen.</p></article>
+<article class="card reveal"><h3>Garantiert NovaWeb Top-Plätze bei Google?</h3><p>Nein. Wir können SEO-Grundlagen umsetzen, aber Suchmaschinen-Rankings hängen von vielen Faktoren ab und lassen sich nicht garantieren.</p></article>
+</div></div></section>
+
+<section id="kontakt"><div class="wrap"><div class="cta reveal">
+<div class="eyebrow">Lass uns gemeinsam starten</div><h2>Erzähl mir von <span class="gradient">deiner Idee.</span></h2>
+<p class="sub">Du hast Fragen oder möchtest wissen, was für dein Unternehmen sinnvoll wäre? Schreib mir. Ich freue mich darauf, von deinem Projekt zu hören.</p>
+<div class="contactline"><a href="mailto:info.novaweb@gmx.ch?subject=Anfrage%20an%20NovaWeb">info.novaweb@gmx.ch</a><span class="sub">·</span><span class="sub">Bern und Umgebung</span></div>
+<div class="actions"><a class="btn" href="mailto:info.novaweb@gmx.ch?subject=Unverbindliche%20Projektanfrage%20NovaWeb">E-Mail an NovaWeb ↗</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="logo" href="#home">NOVA<span>WEB</span></a><div>We build your digital future.</div></div><div>© 2026 NovaWeb · Bern und Umgebung</div></div></footer>
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);} });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
